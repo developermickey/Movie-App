@@ -10,8 +10,8 @@ const Navbar = () => {
     { name: "Home", path: "/" },
     { name: "Movies", path: "/movies" },
     { name: "WatchList", path: "/watchlist" },
-    { name: "About", path: "/about" },
-    { name: "Contact", path: "/contact" },
+    { name: "About Us", path: "/about" },
+    { name: "Contact Us", path: "/contact" },
   ];
 
   return (
