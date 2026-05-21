@@ -8,6 +8,7 @@ import Movies from './pages/Movies'
 import WatchList from './pages/WatchList'
 import ContactUs from './pages/ContactUs'
 import HomePage from './pages/Home'
+import Footer from './components/Footer'
 
 const App = () => {
   return (
@@ -20,6 +21,7 @@ const App = () => {
         <Route path="/movies" element={<Movies />} />
         <Route path="/watchlist" element={<WatchList />} />
      </Routes>
+     <Footer/>
     
     </>
   )
