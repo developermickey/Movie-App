@@ -7,13 +7,14 @@ import About from './pages/About'
 import Movies from './pages/Movies'
 import WatchList from './pages/WatchList'
 import ContactUs from './pages/ContactUs'
+import HomePage from './pages/Home'
 
 const App = () => {
   return (
     <>
      <Navbar />
      <Routes>
-        <Route path="/" element={<Home />} />
+        <Route path="/" element={<HomePage />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<ContactUs />} />
         <Route path="/movies" element={<Movies />} />
